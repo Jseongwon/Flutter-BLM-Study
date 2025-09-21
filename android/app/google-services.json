@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "736575541742",
+    "project_id": "bml-app-918a9",
+    "storage_bucket": "bml-app-918a9.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:736575541742:android:0cdcde5d0a9ea153d9beff",
+        "android_client_info": {
+          "package_name": "com.seongwon.flutter_study"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDdVt3jg-KBfXcA9ZVk_6YpbSIOI309zgc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
